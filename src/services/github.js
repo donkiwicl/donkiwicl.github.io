@@ -1,12 +1,11 @@
-// Datos y URLs relacionados con la cuenta de GitHub de DonKiwi.
+// Datos y utilidades relacionadas con la presencia de DonKiwi en GitHub, YouTube y donkiwi.cl.
+export const SITE_DOMAIN = 'donkiwi.cl'
+export const SITE_URL = 'https://donkiwi.cl'
 export const GITHUB_USER = 'donkiwicl'
 export const GITHUB_PROFILE_URL = `https://github.com/${GITHUB_USER}`
 export const GITHUB_AVATAR_URL = `https://avatars.githubusercontent.com/${GITHUB_USER}`
-
-const API = 'https://api.github.com'
-
-export const userUrl = () => `${API}/users/${GITHUB_USER}`
-export const reposUrl = () => `${API}/users/${GITHUB_USER}/repos?sort=updated&per_page=100`
+export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@DonKiwiKawaii'
+export const YOUTUBE_CHANNEL_NAME = 'DonKiwiKawaii'
 
 /** Quita forks y ordena por estrellas (desc) y luego por fecha de actualización. */
 export function prepareRepos(repos) {

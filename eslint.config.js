@@ -19,8 +19,8 @@ export default defineConfig([
     },
   },
   {
-    // Archivos que se ejecutan en Node (configuración y pruebas E2E con Playwright).
-    files: ['*.config.js', 'e2e/**/*.js'],
+    // Archivos que se ejecutan en Node (configuración, sincronizador y pruebas E2E con Playwright).
+    files: ['*.config.js', 'e2e/**/*.js', 'scripts/**/*.{js,mjs}'],
     languageOptions: { globals: globals.node },
   },
   {

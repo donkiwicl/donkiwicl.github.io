@@ -1,24 +1,29 @@
 import { Link, NavLink } from 'react-router'
-import { GITHUB_PROFILE_URL } from '../services/github.js'
+import { GITHUB_PROFILE_URL, SITE_DOMAIN } from '../services/github.js'
 
-// NavLink agrega la clase "active" automáticamente al link de la página actual.
 export default function Navbar() {
   return (
     <header className="navbar">
       <nav className="container navbar__inner" aria-label="Principal">
         <Link to="/" className="brand">
           <span className="brand__kiwi" aria-hidden="true" />
-          DonKiwi
+          <span>DonKiwi</span>
+          <span className="brand__domain">{SITE_DOMAIN}</span>
         </Link>
         <ul className="navbar__links">
           <li>
-            <NavLink to="/" end>Inicio</NavLink>
+            <NavLink to="/" end>
+              Inicio
+            </NavLink>
           </li>
           <li>
-            <NavLink to="/portafolio">Portafolio</NavLink>
+            <NavLink to="/proyectos">Proyectos</NavLink>
           </li>
           <li>
-            <NavLink to="/pokedex">Pokédex</NavLink>
+            <NavLink to="/material">Material</NavLink>
+          </li>
+          <li>
+            <NavLink to="/videos">Videos</NavLink>
           </li>
           <li>
             <a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer">

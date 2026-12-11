@@ -17,9 +17,11 @@ export default defineConfig({
     video: 'retain-on-failure',
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
-  // Playwright compila la app y levanta `vite preview` antes de correr las pruebas.
+  // En local compila y levanta `vite preview`; en CI reutiliza el build recién generado.
   webServer: {
-    command: 'npm run build && npm run preview -- --port 4173 --strictPort',
+    command: process.env.CI
+      ? 'npm run preview -- --port 4173 --strictPort'
+      : 'npm run build && npm run preview -- --port 4173 --strictPort',
     url: 'http://localhost:4173',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,

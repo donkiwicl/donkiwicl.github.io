@@ -1,13 +1,22 @@
-import { Outlet } from 'react-router'
+import { useEffect } from 'react'
+import { Outlet, useLocation } from 'react-router'
 import Navbar from './Navbar.jsx'
 import Footer from './Footer.jsx'
 
-// <Outlet /> es el "hueco" donde React Router dibuja la página de la ruta actual.
 export default function Layout() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo?.(0, 0)
+  }, [pathname])
+
   return (
     <div className="app">
+      <a className="skip-link" href="#contenido">
+        Ir al contenido principal
+      </a>
       <Navbar />
-      <main className="container">
+      <main id="contenido" className="container">
         <Outlet />
       </main>
       <Footer />

@@ -1,25 +1,29 @@
-# Integración y despliegue continuo (CI/CD):
-# cada push a "main" revisa el código, corre las pruebas y, si todo pasa, publica en GitHub Pages.
-name: CI y despliegue a GitHub Pages
+# Integración, sincronización y despliegue continuo (CI/CD) para donkiwi.cl:
+# - En push a main, ejecución diaria programada o ejecución manual: sincroniza repos de GitHub,
+#   videos de @DonKiwiKawaii y avisos (Issues "aviso"), prueba, compila y publica en GitHub Pages.
+# - En pull_request: valida lint, pruebas unitarias + cobertura, build y E2E sin desplegar.
+name: CI, sincronización y despliegue a donkiwi.cl
 
 on:
   push:
     branches: [main]
   pull_request:
-  workflow_dispatch: # permite ejecutarlo a mano desde la pestaña "Actions"
+  schedule:
+    # Sincroniza diariamente a las 06:00 UTC (~03:00 Chile) nuevos repos, videos y avisos.
+    - cron: '0 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   test-y-build:
     runs-on: ubuntu-latest
+    concurrency:
+      group: ci-${{ github.workflow }}-${{ github.ref }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v7
 
@@ -30,6 +34,12 @@ jobs:
 
       - name: Instalar dependencias
         run: npm ci
+
+      - name: Sincronizar repositorios de GitHub, videos de YouTube y avisos
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run sync
 
       - name: Lint (ESLint)
         run: npm run lint
@@ -45,6 +55,9 @@ jobs:
           path: coverage/
           if-no-files-found: ignore
           retention-days: 30
+
+      - name: Build de producción
+        run: npm run build
 
       - name: Instalar navegador para Playwright
         run: npx playwright install --with-deps chromium
@@ -64,23 +77,23 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
-      - name: Build de producción
-        run: npm run build
-
       - name: Subir carpeta dist como artefacto de Pages
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: test-y-build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Publicar en GitHub Pages
+      - name: Publicar en GitHub Pages (donkiwi.cl)
         id: deployment
         uses: actions/deploy-pages@v5

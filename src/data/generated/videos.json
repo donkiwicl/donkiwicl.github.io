@@ -1,0 +1,173 @@
+{
+  "syncedAt": "2026-12-11T15:06:49.101Z",
+  "channelId": "UCKFiRHNEGYdAjbc5hAiOUBg",
+  "channelUrl": "https://www.youtube.com/@DonKiwiKawaii",
+  "channelName": "DonKiwiKawaii",
+  "videos": [
+    {
+      "id": "YuoS6wVNDFU",
+      "title": "Taller POO - Examen / 05 de Diciembre de 2026",
+      "published": "2026-12-07T14:15:16+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=YuoS6wVNDFU",
+      "thumbnail": "https://i.ytimg.com/vi/YuoS6wVNDFU/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "bqw9Aos9usg",
+      "title": "Taller POO - Examen / 02 de Diciembre de 2026",
+      "published": "2026-12-03T00:17:27+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=bqw9Aos9usg",
+      "thumbnail": "https://i.ytimg.com/vi/bqw9Aos9usg/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "ePqMrgTdMeE",
+      "title": "Taller POO - EP3 / 28 de Noviembre de 2026",
+      "published": "2026-12-01T15:49:00+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=ePqMrgTdMeE",
+      "thumbnail": "https://i.ytimg.com/vi/ePqMrgTdMeE/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "rZCbiwP8kdo",
+      "title": "Taller POO - EP3 / 25 de Noviembre de 2026",
+      "published": "2026-11-26T00:12:58+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=rZCbiwP8kdo",
+      "thumbnail": "https://i.ytimg.com/vi/rZCbiwP8kdo/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "IAYMTtP_EqM",
+      "title": "Taller POO - EP3 / 21 de Noviembre de 2026",
+      "published": "2026-11-21T18:03:42+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=IAYMTtP_EqM",
+      "thumbnail": "https://i.ytimg.com/vi/IAYMTtP_EqM/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "uLCw_vQXZAk",
+      "title": "Taller POO - EP3 / 18 de Noviembre de 2026",
+      "published": "2026-11-21T18:03:38+00:00",
+      "description": "Repositorio del material de clases: https://github.com/donkiwicl/poo_vivero_bd\nPresentación Utilizada: https://donkiwicl.github.io/poo_vivero_bd\nURL del servidor de Discord: https://discord.gg/UdUxAquFd",
+      "url": "https://www.youtube.com/watch?v=uLCw_vQXZAk",
+      "thumbnail": "https://i.ytimg.com/vi/uLCw_vQXZAk/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "5v4Tpzksed8",
+      "title": "Vivero Hojas del Sur · Pasos 1, 2 y 3: SQL, conexión JDBC y configuración (MySQL y Oracle) | DSY1102",
+      "published": "2026-11-20T14:06:48+00:00",
+      "description": "Video 1 de 4 del caso «Vivero Hojas del Sur»: de archivos JSON a base de datos con Java y JDBC (DSY1102 · Desarrollo Orientado a Objetos).\n\nRepasamos el modelo relacional del vivero, creamos las tablas, abrimos la primera conexión JDBC y sacamos la configuración a db.properties, comparando lado a lado MySQL 8 y Oracle XE 21c.\n\n📂 Código del caso: https://github.com/donkiwicl/poo_vivero_bd\nℹ️ El repositorio trae la versión MySQL. Los ejemplos de Oracle XE 21c son una adaptación para el video.\n\n⏱️ Capítulos\n0:00 Introducción\n0:17 Paso 1 · Modelo relacional\n0:36 Paso 1 · Crear las tablas (DDL)\n1:00 Paso 1 · Consultas: qué cambia\n1:17 Paso 2 · Las piezas de JDBC\n1:35 Paso 2 · La URL de conexión\n1:52 Paso 2 · try-with-resources\n2:10 Paso 3 · db.properties\n2:30 Paso 3 · Diagnóstico de errores\n2:47 Resumen\n\n#Java #JDBC #MySQL #Oracle #POO",
+      "url": "https://www.youtube.com/watch?v=5v4Tpzksed8",
+      "thumbnail": "https://i.ytimg.com/vi/5v4Tpzksed8/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "7bmjNZqitZw",
+      "title": "Vivero Hojas del Sur · Pasos 4 y 5: CRUD con Statement y PreparedStatement | DSY1102",
+      "published": "2026-11-20T14:06:45+00:00",
+      "description": "Video 2 de 4 del caso «Vivero Hojas del Sur»: de archivos JSON a base de datos con Java y JDBC (DSY1102 · Desarrollo Orientado a Objetos).\n\nEjecutamos el CRUD completo desde Java: executeQuery vs executeUpdate, mapeo de ResultSet a objetos, inyección SQL demostrada y su solución con PreparedStatement, batch y transacciones, en MySQL 8 y Oracle XE 21c.\n\n📂 Código del caso: https://github.com/donkiwicl/poo_vivero_bd\nℹ️ El repositorio trae la versión MySQL. Los ejemplos de Oracle XE 21c son una adaptación para el video.\n\n⏱️ Capítulos\n0:00 Introducción\n0:16 Paso 4 · executeQuery vs executeUpdate\n0:36 Paso 4 · De filas a objetos\n0:57 Paso 4 · Escribir con Statement\n1:18 Paso 4 · Inyección SQL\n1:36 Paso 5 · PreparedStatement\n1:53 Paso 5 · DemoInyeccion\n2:09 Paso 5 · Lo que cambia en Oracle\n2:28 Paso 5 · Batch y transacción\n2:43 Errores frecuentes\n3:01 Resumen\n\n#Java #JDBC #MySQL #Oracle #POO",
+      "url": "https://www.youtube.com/watch?v=7bmjNZqitZw",
+      "thumbnail": "https://i.ytimg.com/vi/7bmjNZqitZw/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "thI4d2HD2S4",
+      "title": "Vivero Hojas del Sur · Paso 6: refactorización de la capa DAO (MySQL y Oracle) | DSY1102",
+      "published": "2026-11-20T14:06:42+00:00",
+      "description": "Video 3 de 4 del caso «Vivero Hojas del Sur»: de archivos JSON a base de datos con Java y JDBC (DSY1102 · Desarrollo Orientado a Objetos).\n \nSeparamos qué datos necesita la aplicación de cómo se obtienen: interfaz PlantaDao, una implementación por motor (MySQL y Oracle), PersistenciaException y PlantaRepository con inyección de dependencias.\n \n📂 Código del caso: https://github.com/donkiwicl/poo_vivero_bd\nℹ️ El repositorio trae la versión MySQL. Los ejemplos de Oracle XE 21c son una adaptación para el video.\n \n⏱️ Capítulos\n0:00 Introducción\n0:16 El problema de los pasos 4 y 5\n0:34 Antes y después\n0:52 Las capas\n1:09 El contrato PlantaDao\n1:25 Una implementación por motor\n1:44 PersistenciaException\n2:02 Inyección de dependencias\n2:18 Pasar de MySQL a Oracle\n2:34 Ejecutar y cierre\n \n#Java #JDBC #MySQL #Oracle #POO",
+      "url": "https://www.youtube.com/watch?v=thI4d2HD2S4",
+      "thumbnail": "https://i.ytimg.com/vi/thI4d2HD2S4/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "QYL4a-y8h0Y",
+      "title": "Vivero Hojas del Sur · Paso 7: integración con JavaFX (MySQL y Oracle) | DSY1102",
+      "published": "2026-11-20T14:06:39+00:00",
+      "description": "Video 4 de 4 del caso «Vivero Hojas del Sur»: de archivos JSON a base de datos con Java y JDBC (DSY1102 · Desarrollo Orientado a Objetos).\n \nConectamos la tabla y el formulario de JavaFX al repositorio del paso 6: ObservableList, TableView, el ciclo de cada botón, manejo de errores con Alert y cómo cambiar de MySQL a Oracle con una sola línea.\n \n📂 Código del caso: https://github.com/donkiwicl/poo_vivero_bd\nℹ️ El repositorio trae la versión MySQL. Los ejemplos de Oracle XE 21c son una adaptación para el video.\n \n⏱️ Capítulos\n0:00 Introducción\n0:14 La aplicación\n0:33 Qué se agrega\n0:48 ObservableList + TableView\n1:09 El ciclo de cada botón\n1:28 Dos tipos de error\n1:49 MySQL u Oracle: una línea\n2:06 Ejecutar y probar\n2:26 Errores frecuentes\n2:44 Cierre del recorrido\n \n#Java #JDBC #MySQL #Oracle #POO",
+      "url": "https://www.youtube.com/watch?v=QYL4a-y8h0Y",
+      "thumbnail": "https://i.ytimg.com/vi/QYL4a-y8h0Y/hqdefault.jpg",
+      "repoName": "poo_vivero_bd",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_bd",
+      "course": "dsy1102"
+    },
+    {
+      "id": "-1BHA8HHZng",
+      "title": "Reforzamiento JavaFX",
+      "published": "2026-10-31T21:56:28+00:00",
+      "description": "Explicación del Caso https://github.com/donkiwicl/poo_vivero_ep2\n\n🎙️ ¿Nuevo en la transmisión o buscando mejorar? ¡Consulta StreamYard y obtén un descuento de $10! 😍 https://streamyard.com/pal/d/5088636050079744",
+      "url": "https://www.youtube.com/watch?v=-1BHA8HHZng",
+      "thumbnail": "https://i.ytimg.com/vi/-1BHA8HHZng/hqdefault.jpg",
+      "repoName": "poo_vivero_ep2",
+      "repoUrl": "https://github.com/donkiwicl/poo_vivero_ep2",
+      "course": "dsy1102"
+    },
+    {
+      "id": "zCyDaXi8DLQ",
+      "title": "Transmisión en vivo de DonKiwiKawaii",
+      "published": "2026-10-30T17:55:14+00:00",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=zCyDaXi8DLQ",
+      "thumbnail": "https://i.ytimg.com/vi/zCyDaXi8DLQ/hqdefault.jpg",
+      "repoName": null,
+      "repoUrl": null,
+      "course": "general"
+    },
+    {
+      "id": "mRAvy4bl8OA",
+      "title": "Clase Repaso POO - 2026/SEP/24",
+      "published": "2026-09-26T16:25:27+00:00",
+      "description": "Parte 1 (Parcial)  del caso https://github.com/donkiwicl/poo_tareafonda",
+      "url": "https://www.youtube.com/watch?v=mRAvy4bl8OA",
+      "thumbnail": "https://i.ytimg.com/vi/mRAvy4bl8OA/hqdefault.jpg",
+      "repoName": "poo_tareafonda",
+      "repoUrl": "https://github.com/donkiwicl/poo_tareafonda",
+      "course": "dsy1102"
+    },
+    {
+      "id": "P1_QRh1WClE",
+      "title": "Clase Repaso POO - 2026/SEP/26",
+      "published": "2026-09-26T16:18:51+00:00",
+      "description": "Parte 2 del caso https://github.com/donkiwicl/poo_tareafonda",
+      "url": "https://www.youtube.com/watch?v=P1_QRh1WClE",
+      "thumbnail": "https://i.ytimg.com/vi/P1_QRh1WClE/hqdefault.jpg",
+      "repoName": "poo_tareafonda",
+      "repoUrl": "https://github.com/donkiwicl/poo_tareafonda",
+      "course": "dsy1102"
+    },
+    {
+      "id": "QmyLI0cmHLw",
+      "title": "Intro",
+      "published": "2026-09-15T16:02:48+00:00",
+      "description": "Introducción del ayudante",
+      "url": "https://www.youtube.com/watch?v=QmyLI0cmHLw",
+      "thumbnail": "https://i.ytimg.com/vi/QmyLI0cmHLw/hqdefault.jpg",
+      "repoName": null,
+      "repoUrl": null,
+      "course": "general"
+    }
+  ]
+}

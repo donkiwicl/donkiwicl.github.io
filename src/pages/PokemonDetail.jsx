@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router'
+import { Link, useLocation, useParams } from 'react-router'
 import { ErrorMessage, Loading } from '../components/Status.jsx'
 import { useFetch } from '../hooks/useFetch.js'
 import { STAT_LABELS, artworkUrl, capitalize, formatId, pokemonUrl } from '../services/pokeapi.js'
@@ -6,18 +6,19 @@ import { STAT_LABELS, artworkUrl, capitalize, formatId, pokemonUrl } from '../se
 const MAX_STAT = 255
 
 export default function PokemonDetail() {
-  // useParams lee el segmento dinámico ":name" definido en App.jsx
   const { name } = useParams()
+  const location = useLocation()
+  const backTo = location.state?.from ?? '/pokedex'
   const { data: pokemon, error, loading } = useFetch(pokemonUrl(name))
 
   return (
     <section>
-      <Link to="/pokedex" className="back-link">← Volver a la Pokédex</Link>
+      <Link to={backTo} className="back-link">
+        ← Volver a la Pokédex
+      </Link>
 
       {loading && <Loading text={`Buscando a ${name}…`} />}
-      {error && (
-        <ErrorMessage error={new Error(`no encontramos a "${name}" (${error.message})`)} />
-      )}
+      {error && <ErrorMessage error={new Error(`no encontramos a "${name}" (${error.message})`)} />}
 
       {pokemon && (
         <article className="card detail">
@@ -33,7 +34,9 @@ export default function PokemonDetail() {
             <h1>{capitalize(pokemon.name)}</h1>
             <ul className="chips" aria-label="Tipos">
               {pokemon.types.map(({ type }) => (
-                <li key={type.name} className={`tag type type--${type.name}`}>{type.name}</li>
+                <li key={type.name} className={`tag type type--${type.name}`}>
+                  {type.name}
+                </li>
               ))}
             </ul>
             <dl className="detail__facts">
@@ -48,15 +51,26 @@ export default function PokemonDetail() {
             </dl>
             <h2>Estadísticas base</h2>
             <ul className="stats">
-              {pokemon.stats.map(({ stat, base_stat }) => (
-                <li key={stat.name}>
-                  <span className="stats__label">{STAT_LABELS[stat.name] ?? stat.name}</span>
-                  <span className="stats__value">{base_stat}</span>
-                  <span className="stats__bar">
-                    <span style={{ width: `${(base_stat / MAX_STAT) * 100}%` }} />
-                  </span>
-                </li>
-              ))}
+              {pokemon.stats.map(({ stat, base_stat }) => {
+                const label = STAT_LABELS[stat.name] ?? stat.name
+                const pct = Math.min(100, (base_stat / MAX_STAT) * 100)
+                return (
+                  <li key={stat.name}>
+                    <span className="stats__label">{label}</span>
+                    <span className="stats__value">{base_stat}</span>
+                    <span
+                      className="stats__bar"
+                      role="progressbar"
+                      aria-label={label}
+                      aria-valuenow={base_stat}
+                      aria-valuemin={0}
+                      aria-valuemax={MAX_STAT}
+                    >
+                      <span style={{ width: `${pct}%` }} />
+                    </span>
+                  </li>
+                )
+              })}
             </ul>
           </div>
         </article>
