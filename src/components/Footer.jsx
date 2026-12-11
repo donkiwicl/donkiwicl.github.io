@@ -1,6 +1,11 @@
 import { Link } from 'react-router'
 import { getCatalogMeta } from '../services/catalog.js'
-import { GITHUB_PROFILE_URL, SITE_DOMAIN, YOUTUBE_CHANNEL_URL } from '../services/github.js'
+import {
+  GITHUB_PROFILE_URL,
+  INSTAGRAM_URL,
+  SITE_DOMAIN,
+  YOUTUBE_CHANNEL_URL,
+} from '../services/github.js'
 
 export default function Footer() {
   const { reposSyncedAt } = getCatalogMeta()
@@ -28,6 +33,11 @@ export default function Footer() {
           <li>
             <a href={YOUTUBE_CHANNEL_URL} target="_blank" rel="noreferrer">
               YouTube ↗
+            </a>
+          </li>
+          <li>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
+              Instagram ↗
             </a>
           </li>
           <li>

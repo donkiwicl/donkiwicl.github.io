@@ -2,8 +2,9 @@
 
 Portal docente para los cursos de Ingeniería en Informática (DUOC UC): reúne por asignatura los
 repositorios de [github.com/donkiwicl](https://github.com/donkiwicl), presentaciones interactivas,
-guías paso a paso legibles en la web y clases grabadas del canal
-[@DonKiwiKawaii](https://www.youtube.com/@DonKiwiKawaii).
+guías paso a paso legibles en la web, clases grabadas en
+[YouTube (@DonKiwiKawaii)](https://www.youtube.com/@DonKiwiKawaii) y novedades en
+[Instagram (@donkiwikawaii)](https://instagram.com/donkiwikawaii).
 
 **Stack:** Vite · React 19 · React Compiler · React Router · React Markdown · Vitest + Testing Library · Playwright · GitHub Pages (`donkiwi.cl`)
 

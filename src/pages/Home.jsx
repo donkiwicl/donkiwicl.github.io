@@ -13,6 +13,8 @@ import { getCourseLabel } from '../services/courses.js'
 import {
   GITHUB_AVATAR_URL,
   GITHUB_PROFILE_URL,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
   SITE_DOMAIN,
   YOUTUBE_CHANNEL_URL,
 } from '../services/github.js'
@@ -194,6 +196,9 @@ export default function Home() {
           </Link>
           <a href={YOUTUBE_CHANNEL_URL} target="_blank" rel="noreferrer" className="btn">
             Canal YouTube @DonKiwiKawaii ↗
+          </a>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" className="btn">
+            Instagram @{INSTAGRAM_HANDLE} ↗
           </a>
           <a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer" className="btn btn--ghost">
             github.com/donkiwicl ↗

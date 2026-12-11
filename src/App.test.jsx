@@ -30,9 +30,13 @@ describe('Hub donkiwi.cl y navegación', () => {
       'href',
       'https://github.com/donkiwicl',
     )
-    expect(screen.getByRole('link', { name: /@donkiwikawaii/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /youtube @donkiwikawaii/i })).toHaveAttribute(
       'href',
       'https://www.youtube.com/@DonKiwiKawaii',
+    )
+    expect(screen.getByRole('link', { name: /instagram @donkiwikawaii/i })).toHaveAttribute(
+      'href',
+      'https://instagram.com/donkiwikawaii',
     )
   })
 

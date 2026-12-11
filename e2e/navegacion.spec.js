@@ -8,9 +8,13 @@ test('la portada carga como hub de donkiwi.cl con enlaces a GitHub y YouTube', a
     'href',
     'https://github.com/donkiwicl',
   )
-  await expect(page.getByRole('link', { name: /@DonKiwiKawaii/i })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: /YouTube @DonKiwiKawaii/i })).toHaveAttribute(
     'href',
     'https://www.youtube.com/@DonKiwiKawaii',
+  )
+  await expect(page.getByRole('link', { name: /Instagram @donkiwikawaii/i })).toHaveAttribute(
+    'href',
+    'https://instagram.com/donkiwikawaii',
   )
 })
 
